@@ -4,14 +4,14 @@ def greet(name):
         return f"Hello {name}, Jarvis is online"
 def main():
     trys=3
-    user = input("Enter your name: ").strip()   # strips the question
-    while not user and trys > 0:      # keep going while tries are LEFT
-        user = input(f"Please enter a valid name {trys} left: ").strip()   # strips the answer
+    user = input("Enter your name: ").strip()
+    while not user and trys > 0:
+        user = input(f"Please enter a valid name {trys} left: ").strip()
         trys -= 1
 
-    if not user:                         # still empty after the loop?
+    if not user:
         print("Out of tries. Please restart the program.")
-        return                            # one word: leave main()
+        return
 
     print(greet(user))
 if __name__ == "__main__":
